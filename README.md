@@ -1,7 +1,13 @@
-# DOM Goblin Game
+# домашнее задание «2 dom»
 
-![CI](https://github.com/mygames5/gob-game/actions/workflows/web.yml/badge.svg)
+[![статус сборки](https://github.com/mygames5/goblin-moving/actions/workflows/web.yml/badge.svg)](https://github.com/mygames5/goblin-moving/actions/workflows/web.yml)
 
-Простая реализация перемещения персонажа по игровому полю 4x4.
+[🌍 **посмотреть заготовку с гоблином**](https://mygames5.github.io/goblin-moving/)
 
-[Посмотреть игру на GitHub Pages](https://mygames5.github.io/gob-game/)
+## описание проекта
+реализация заготовки, где гоблин рандомно прыгает по игровому полю 4x4 + счетчик 
+
+- персонаж (картинка) генерируется через код.
+- алгоритм не позволяет гоблину прыгнуть в ту же самую клетку.
+- перемещение реализовано без удаления узлов, только через смену родителя.
+- настроена автоматическая сборка через вебпак и публикация.
